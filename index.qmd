@@ -24,28 +24,27 @@ toc: false
 
 **Associate Professor**  
 [Department of Computer Science and Automation](https://www.csa.iisc.ac.in/)  
-[Indian Institute of Science (IISc), Bengaluru](https://www.iisc.ac.in/)
+[Indian Institute of Science (IISc), Bengaluru](https://iisc.ac.in/)
 
 **Email:** gthoppe [at] iisc.ac.in
 
 [Google Scholar](https://scholar.google.co.in/citations?user=X5zV3s8AAAAJ)
 
 :::
-  
+
 ::::
 
 ## About Me
 
-I am an applied probabilist interested in the mathematical foundations and applications of learning algorithms. My research interests include:
+I am broadly interested in **reinforcement learning and optimization** and am particularly attracted to algorithms that arise naturally from mathematical principles and are useful in practice. In our research group, **[Vivitsu](vivitsu.qmd)**, we study and develop such algorithms in the following areas:
 
-- **Reinforcement learning:** Reliable and scalable algorithms, policy improvement and risk-sensitive decision-making.
-- **Stochastic approximation and optimization:** Design and analysis of learning algorithms.
-- **Applied topology:** Random topological structures and topological data analysis.
-- **AI for healthcare:** Reinforcement learning for computational pathology.
+- **Reinforcement learning:** Foundations of approximate policy iteration, risk-sensitive RL, deep RL and agentic AI (emerging interest).
+- **Stochastic optimization:** Acceleration, distributed learning and learning with adversaries.
+- **AI for healthcare:** Computational pathology, adaptive sensing and efficient inference.
 
-I lead **Vivitsu**, a research group engaged in both theoretical and experimental research.
+I also have research interests in random topology, topological data analysis, blockchains and finance.
 
-Before joining IISc, I held research positions at Duke University and Technion – Israel Institute of Technology. I obtained my PhD and MS from TIFR, Mumbai, under the supervision of Prof. Vivek S. Borkar.
+Before joining IISc, I held research positions at Duke University and Technion – Israel Institute of Technology. I obtained my PhD and MS from the Tata Institute of Fundamental Research (TIFR), Mumbai, under the supervision of [Prof. Vivek S. Borkar](https://www.ee.iitb.ac.in/people/faculty/vivek-shripad-borkar/).
 
 ## Recent News
 
