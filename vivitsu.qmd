@@ -8,7 +8,7 @@ toc: false
 
 ### Research Grants
 
-### Ongoing
+**Ongoing**
 
 - **2026:** [BCD Exploratory Research Project](https://brain-computation.iisc.ac.in/) (1 year)  
   Joint with [Sridharan Devarajan](https://cns.iisc.ac.in/people/sridharan-devarajan/), IISc. [PI]
@@ -19,7 +19,7 @@ toc: false
 - **2024:** [Indo-French Collaborative Research Grant (CEFIPRA)](https://www.cefipra.org/csrp-project/) (3 years)  
   Joint with [Alexandre Reiffers-Masson](https://alreiff.github.io/), IMT Atlantique, France. [PI]
 
-### Completed
+**Completed**
 
 - **2022:** [Core Research Grant (DST-SERB)](http://serb.gov.in/emr.php) (3 years). [PI]
 
