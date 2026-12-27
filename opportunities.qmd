@@ -24,20 +24,12 @@ We aim to advance both the theory and applications of reinforcement
 learning and optimization, questioning established ideas and, when
 necessary, rethinking existing approaches from the ground up.
 
-Vivitsu means "one who wishes to know". In keeping with this spirit,
-I value the following qualities in prospective researchers:
+In keeping with the spirit of our group's name, Vivitsu, we seek candidates "who wish to know". In particular, we seek researchers who:
 
-- **Curiosity and eagerness to learn:** Seek to understand why
-  things work and explore ideas beyond what is taught or assigned.
-
-- **Independent thinking and initiative:** Form your own views
-  and take ownership of problems rather than waiting for instructions.
-
-- **Rigour and clarity:** Develop sound mathematical arguments
-  or meaningful experiments, and communicate ideas precisely.
-
-- **Intellectual courage and perseverance:** Reason from first principles,
-  challenge established ideas when logic demands it, and persist through setbacks.
+- Demonstrate **curiosity and eagerness to learn** by seeking to understand why things work and exploring ideas beyond what is taught or assigned.
+- **Think independently and take initiative** by forming their own views and taking ownership of problems rather than waiting for instructions.
+- Bring **rigour and clarity** to their work by developing sound mathematical arguments, designing meaningful experiments and communicating ideas precisely.
+- Show **intellectual courage and perseverance** by reasoning from first principles, challenging established ideas when logic demands it and persisting through setbacks.
 
 ## How to Apply
 
