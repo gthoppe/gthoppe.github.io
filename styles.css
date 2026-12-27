@@ -1,26 +1,43 @@
 /* Homepage layout */
 
-.academic-home {
-    max-width: 1050px;
-    margin: 0 auto;
-    padding: 0.5rem 0 1rem;
-    line-height: 1.5;
+body:has(.academic-home) #quarto-document-content {
+    margin-top: 0.25rem;
+    padding-top: 0;
 }
-
-/* Hide the redundant default page title */
 
 body:has(.academic-home) #title-block-header {
     display: none;
 }
 
-/* Profile section */
+.academic-home {
+    max-width: 1050px;
+    margin: 0 auto;
+    padding-bottom: 1rem;
+    line-height: 1.5;
+}
+
+/* Paragraphs and lists */
+
+.academic-home p,
+.academic-home ul {
+    margin-bottom: 0.7rem;
+}
+
+.academic-home ul {
+    padding-left: 1.3rem;
+}
+
+.academic-home li {
+    margin-bottom: 0.2rem;
+}
+
+/* Profile layout */
 
 .academic-profile {
     display: grid;
     grid-template-columns: 180px minmax(0, 1fr);
     gap: 2rem;
     align-items: center;
-    padding-bottom: 0;
 }
 
 /* Photograph */
@@ -50,8 +67,12 @@ body:has(.academic-home) #title-block-header {
     margin-bottom: 0.6rem;
 }
 
-.academic-details p {
-    margin-bottom: 0.6rem;
+.native-name p {
+    margin: 0;
+}
+
+.academic-details p:last-child {
+    margin-bottom: 0;
 }
 
 /* Section headings */
@@ -59,46 +80,30 @@ body:has(.academic-home) #title-block-header {
 .academic-home h2 {
     font-size: 1.35rem;
     color: #243c50;
-    margin-top: 1.2rem;
-    margin-bottom: 0.7rem;
-    padding-bottom: 0.3rem;
-    border-bottom: none;
+    margin: 1.2rem 0 0.7rem;
+    padding: 0;
+    border: none;
 }
 
-/* Reduce the gap before Recent News */
+/* Reduce space before the first section */
 
-#recent-news > h2,
-h2#recent-news {
+.academic-profile + section > h2,
+.academic-profile + h2 {
     margin-top: 0.5rem;
-}
-
-/* Compact paragraphs and lists */
-
-.academic-home p {
-    margin-bottom: 0.7rem;
-}
-
-.academic-home ul {
-    padding-left: 1.3rem;
-    margin-bottom: 0.7rem;
-}
-
-.academic-home li {
-    margin-bottom: 0.2rem;
 }
 
 /* Links */
 
 .academic-home a {
-    text-decoration: none;
     color: #175d91;
+    text-decoration: none;
 }
 
 .academic-home a:hover {
     text-decoration: underline;
 }
 
-/* Mobile-friendly layout */
+/* Mobile layout */
 
 @media (max-width: 640px) {
     .academic-profile {
@@ -106,17 +111,6 @@ h2#recent-news {
         gap: 1rem;
         text-align: center;
     }
-
-/* Reduce space between navbar and profile */
-
-body:has(.academic-home) main.content {
-    margin-top: 0.10rem;
-    padding-top: 0;
-}
-
-.academic-home {
-    padding-top: 0;
-}
 
     .academic-photo img {
         max-width: 160px;
