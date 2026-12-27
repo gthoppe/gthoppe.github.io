@@ -1,7 +1,7 @@
 ---
 title: "Gugan Thoppe"
 subtitle: "குகன் தொப்பே · गुगन थोप्पे"
-image: GT_Photo.jpg
+image: profile.jpg
 
 about:
   template: trestles
