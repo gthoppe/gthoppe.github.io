@@ -20,8 +20,8 @@ website:
         text: Research group
       - href: teaching.qmd
         text: Teaching
-      - href: blog.qmd
-        text: Blog
+      - href: notes.qmd
+        text: Lecture Notes
       - href: opportunities.qmd
         text: Opportunities
 
