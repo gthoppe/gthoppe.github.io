@@ -1,33 +1,24 @@
 ---
-title: "Exploratory projects"
+title: "Exploratory Projects"
 toc: false
+page-layout: full
 ---
 
-The following projects are designed to give you a flavour of the
-research we pursue at [Vivitsu](vivitsu.qmd).
+The following projects are designed to give you a flavour of the research we pursue at [Vivitsu](vivitsu.qmd).
 
-You are welcome to explore any of these problems or propose a problem
-of your own. I am particularly interested in how you formulate problems,
-develop solutions, evaluate your ideas and communicate your findings.
+You are welcome to explore any of these problems or propose a problem of your own. I am particularly interested in how you formulate problems, develop solutions, evaluate your ideas and communicate your findings.
+
+---
 
 ## 1. Learning Where to Look
 
-Can an image classification algorithm achieve nearly the same
-accuracy as a full-resolution classifier while processing only
-a small fraction of the image at high resolution?
+Can an image classification algorithm achieve nearly the same accuracy as a full-resolution classifier while processing only a small fraction of the image at high resolution?
 
-Consider an image classification dataset. Resize each image to
-224 × 224 pixels and divide it into 16 non-overlapping patches,
-each of size 56 × 56.
+Consider an image classification dataset. Resize each image to 224 × 224 pixels and divide it into 16 non-overlapping patches, each of size 56 × 56.
 
-The classifier initially receives a 56 × 56 low-resolution
-version of the entire image. It can then select a limited
-number of patches to inspect at full resolution before
-predicting the image class.
+The classifier initially receives a 56 × 56 low-resolution version of the entire image. It can then select a limited number of patches to inspect at full resolution before predicting the image class.
 
-Develop a strategy for selecting these patches and making
-the final prediction. Patch selection should use only the
-low-resolution image and previously inspected patches.
+Develop a strategy for selecting these patches and making the final prediction. Patch selection should use only the low-resolution image and previously inspected patches.
 
 Compare your approach against:
 
@@ -35,67 +26,53 @@ Compare your approach against:
 - Classification using randomly selected high-resolution patches.
 - Classification using the entire high-resolution image.
 
-Report classification accuracy as a function of the number
-of high-resolution patches used.
+Report classification accuracy as a function of the number of high-resolution patches used.
 
-**Goal:** Approach full-resolution classification accuracy while
-processing substantially less high-resolution information.
+**Goal:** Approach full-resolution classification accuracy while processing substantially less high-resolution information.
 
 **Suggested reading:**
 
-- [SASHA: Sequential Attention-based Sampling for Histopathological Analysis](https://arxiv.org/abs/2507.05077), NeurIPS 2025.
+- [Sequential Attention-based Sampling for Histopathological Analysis (SASHA)](https://arxiv.org/abs/2507.05077), Gogisetty et al., NeurIPS 2025.
+
+---
 
 ## 2. Understanding Policy Improvement
 
-Policy iteration produces progressively better policies when
-policy evaluation is exact. Does this property continue to
-hold when we use function approximation?
+Policy iteration produces progressively better policies when policy evaluation is exact. Does this property continue to hold when we use function approximation?
 
-Construct a small discounted Markov decision process with
-four to six states and two actions per state.
+Construct a small discounted Markov decision process with four to six states and two actions per state.
 
 Implement the following two methods:
 
 - Policy iteration using exact policy evaluation.
-- Approximate policy iteration, in which the value function
-  is approximated using a linear combination of a small
-  number of features.
+- Approximate policy iteration, in which the value function is approximated using a linear combination of a small number of features.
 
 Start both methods from the same initial policy.
 
-At every iteration, compute the true value function of the
-resulting policy, independently of the approximation used
-by the algorithm.
+At every iteration, compute the true value function of the resulting policy, independently of the approximation used by the algorithm.
 
-Experiment with different feature representations and
-investigate whether approximate policy iteration can
-produce policies that are worse than their predecessors.
+Experiment with different feature representations and investigate whether approximate policy iteration can produce policies that are worse than their predecessors.
 
-If you observe such behaviour, try to explain why it occurs
-and explore ways to prevent it.
+If you observe such behaviour, try to explain why it occurs and explore ways to prevent it.
 
-**Goal:** Understand the relationship between value function
-approximation and policy improvement.
+**Goal:** Understand the relationship between value function approximation and policy improvement.
 
 **Suggested reading:**
 
-- [Monotone and Conservative Policy Iteration Beyond the Tabular Case](https://arxiv.org/abs/2506.07134).
+- [Monotone and Conservative Policy Iteration Beyond the Tabular Case](https://arxiv.org/abs/2506.07134), Eshwar et al., AISTATS 2026.
+
+---
 
 ## 3. Decision-Making Under Risk
 
-Should a decision maker choose an action with a high expected
-reward if it also carries a small probability of a severe loss?
+Should a decision maker choose an action with a high expected reward if it also carries a small probability of a severe loss?
 
-Consider an agent that makes decisions over five time steps.
-At each step, it can choose one of two actions:
+Consider an agent that makes decisions over five time steps. At each step, it can choose one of two actions:
 
 - **Safe:** Receive a reward of 1 and continue.
-- **Risky:** With probability 0.98, receive a reward of 3 and
-  continue. With probability 0.02, receive a reward of -25
-  and terminate the episode.
+- **Risky:** With probability 0.98, receive a reward of 3 and continue. With probability 0.02, receive a reward of -25 and terminate the episode.
 
-First, find a policy that maximizes the expected cumulative
-reward.
+First, find a policy that maximizes the expected cumulative reward.
 
 Next, find a policy that maximizes the entropic utility
 
@@ -106,8 +83,7 @@ U_\lambda(G)
 \log \mathbb{E}\left[e^{-\lambda G}\right],
 $$
 
-where $G$ is the cumulative reward and $\lambda > 0$
-represents the degree of risk aversion.
+where $G$ is the cumulative reward and $\lambda > 0$ represents the degree of risk aversion.
 
 Compare the resulting policies in terms of:
 
@@ -116,31 +92,24 @@ Compare the resulting policies in terms of:
 - Entropic utility.
 - Choice of safe and risky actions at different time steps.
 
-Investigate how the optimal policy changes as the risk
-aversion parameter increases.
+Investigate how the optimal policy changes as the risk aversion parameter increases.
 
-**Goal:** Understand how accounting for risk changes
-sequential decision-making.
+**Goal:** Understand how accounting for risk changes sequential decision-making.
 
 **Suggested reading:**
 
 - [Risk-Sensitive Reinforcement Learning: Near-Optimal Risk-Sample Tradeoff in Regret](https://arxiv.org/abs/2006.13827), Fei et al., NeurIPS 2020.
 - [Reinforcement Learning for Exponential Utility: Algorithms and Convergence in Discounted MDPs](https://arxiv.org/abs/2605.08053), Thoppe et al., NeurIPS 2026.
 
+---
+
 ## 4. Decision-Making with Changing Preferences
 
-Why do people sometimes make plans that they subsequently
-choose not to follow?
+Why do people sometimes make plans that they subsequently choose not to follow?
 
-Consider a person who must complete a task on one of three
-successive days. The costs of completing the task on Days 1,
-2 and 3 are 4, 5 and 8 units, respectively. The task must
-be completed by Day 3.
+Consider a person who must complete a task on one of three successive days. The costs of completing the task on Days 1, 2 and 3 are 4, 5 and 8 units, respectively. The task must be completed by Day 3.
 
-Assume that the person discounts future costs using
-quasi-hyperbolic discounting. A cost incurred immediately
-has weight 1, while a cost incurred $k$ days in the future
-has weight
+Assume that the person discounts future costs using quasi-hyperbolic discounting. A cost incurred immediately has weight 1, while a cost incurred $k$ days in the future has weight
 
 $$
 \beta \delta^k, \qquad k \geq 1,
@@ -153,22 +122,20 @@ Begin with $\beta = 0.5$ and $\delta = 0.9$.
 Study the following questions:
 
 - On Day 1, when does the person plan to complete the task?
-- If the task remains unfinished on Day 2, does the person
-  revise this plan?
-- How does the outcome compare with that of a person who
-  commits to the initial plan?
+- If the task remains unfinished on Day 2, does the person revise this plan?
+- How does the outcome compare with that of a person who commits to the initial plan?
 - What changes when $\beta = 1$?
 
-Vary the discount parameters and task completion costs
-to identify settings in which procrastination occurs.
+Vary the discount parameters and task completion costs to identify settings in which procrastination occurs.
 
-**Goal:** Understand how time-inconsistent preferences lead
-to differences between planned and actual decisions.
+**Goal:** Understand how time-inconsistent preferences lead to differences between planned and actual decisions.
 
 **Suggested reading:**
 
 - [Doing It Now or Later](https://doi.org/10.1257/aer.89.1.103), O'Donoghue and Rabin, American Economic Review, 1999.
-- [Reinforcement Learning with Quasi-Hyperbolic Discounting](https://arxiv.org/abs/2409.10583), Eshwar, Motwani, Roy and Thoppe.
+- [Reinforcement Learning with Quasi-Hyperbolic Discounting](https://arxiv.org/abs/2409.10583), Eshwar et al., IEEE CDC 2024.
+
+---
 
 ## Sharing Your Work
 
@@ -178,9 +145,6 @@ If you wish to share your findings, please prepare:
 - A link to your code, where applicable.
 - A discussion of limitations and possible extensions.
 
-The objective is not to obtain perfect results or complete
-a publication-quality research project. A carefully reasoned
-partial solution is equally welcome.
+The objective is not to obtain perfect results or complete a publication-quality research project. A carefully reasoned partial solution is equally welcome.
 
-If you have already undertaken a relevant research project,
-you may share that work instead.
+If you have already undertaken a relevant research project, you may share that work instead.
