@@ -1,6 +1,8 @@
 project:
   type: website
   output-dir: _site
+  resources:
+    - profile.jpg
 
 website:
   title: "Gugan Thoppe"
