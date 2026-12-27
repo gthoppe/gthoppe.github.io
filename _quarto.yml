@@ -4,10 +4,13 @@ project:
 
 website:
   title: "Gugan Thoppe"
+  site-url: https://gthoppe.github.io
   navbar:
+    background: "#243c50"
+    foreground: white
     left:
       - href: index.qmd
-        text: About Me
+        text: Home
 
 format:
   html:
