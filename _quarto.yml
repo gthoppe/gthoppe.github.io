@@ -19,7 +19,7 @@ website:
       - href: honours.qmd
         text: Honours
       - href: teaching.qmd
-        text: Teaching & Notes
+        text: Teaching
       - href: vivitsu.qmd
         text: Research group
       - href: opportunities.qmd
