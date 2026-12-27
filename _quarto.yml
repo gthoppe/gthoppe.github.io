@@ -16,12 +16,14 @@ website:
         text: Home
       - href: research.qmd
         text: Research
-      - href: vivitsu.qmd
-        text: Research group
+      - href: honours.qmd
+        text: honours
       - href: teaching.qmd
         text: Teaching
       - href: notes.qmd
-        text: Lecture Notes
+        text: Lecture notes
+      - href: vivitsu.qmd
+        text: Research group
       - href: opportunities.qmd
         text: Opportunities
 
