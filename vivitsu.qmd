@@ -1,3 +1,28 @@
 ---
-title: "Vivitsu"
+title: "Vivitsu – Research Group"
+page-layout: full
+toc: false
 ---
+
+## Research Funding and Industry Partnerships
+
+### Research Grants
+
+- **2026:** [BCD Exploratory Research Project](https://brain-computation.iisc.ac.in/) (1 year)  
+  Joint with [Sridharan Devarajan](https://cns.iisc.ac.in/people/sridharan-devarajan/), IISc. [PI]
+
+- **2025:** [Advanced Research Grant (ANRF)](https://anrfonline.in/ANRF/arg_anrf?HomePage=New) (3 years)  
+  Joint with [Aditya Gopalan](https://ece.iisc.ac.in/~aditya/), IISc. [PI]
+
+- **2024:** [Indo-French Collaborative Research Grant (CEFIPRA)](https://www.cefipra.org/csrp-project/) (3 years)  
+  Joint with [Alexandre Reiffers-Masson](https://alreiff.github.io/), IMT Atlantique, France. [PI]
+
+- **2022:** [Core Research Grant (DST-SERB)](http://serb.gov.in/emr.php) (3 years). [PI]
+
+- **2020:** IISc Start-up Research Grant (2 years). [PI]
+
+### Industry Partnerships
+
+- **2023:** [Walmart](https://corporate.walmart.com/about/international/walmart-india) – Corporate Social Responsibility (CSR) Research Grant (5 years). [Co-PI]
+
+- **2023:** [National Payments Corporation of India (NPCI)](https://www.npci.org.in/) – Collaborative Research Project (3 years). [Co-PI]
