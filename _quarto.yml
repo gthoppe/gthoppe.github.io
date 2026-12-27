@@ -13,6 +13,16 @@ website:
     left:
       - href: index.qmd
         text: Home
+      - href: research.qmd
+        text: Research
+      - href: vivitsu.qmd
+        text: Vivitsu
+      - href: teaching.qmd
+        text: Teaching
+      - href: blog.qmd
+        text: Blog
+      - href: opportunities.qmd
+        text: Opportunities
 
 format:
   html:
