@@ -23,12 +23,12 @@ toc: false
 :::
 
 **Associate Professor**  
-Department of Computer Science and Automation  
-Indian Institute of Science (IISc), Bengaluru
+[Department of Computer Science and Automation](https://www.csa.iisc.ac.in/)  
+[Indian Institute of Science (IISc), Bengaluru](https://www.iisc.ac.in/)
 
 **Email:** gthoppe [at] iisc.ac.in
 
-[Google Scholar](https://scholar.google.co.in/citations?user=X5zV3s8AAAAJ) · [GitHub](https://github.com/gthoppe) · [IISc](https://www.csa.iisc.ac.in/people/gugan-thoppe/)
+[Google Scholar](https://scholar.google.co.in/citations?user=X5zV3s8AAAAJ)
 
 :::
 
