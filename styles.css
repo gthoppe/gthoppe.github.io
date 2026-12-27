@@ -1,15 +1,24 @@
-@media (min-width: 900px) {
-  .quarto-about-trestles {
-    display: flow-root !important;
-  }
+.home-profile {
+  float: left;
+  width: 28%;
+  max-width: 220px;
+  margin: 0 2rem 1rem 0;
+  text-align: center;
+}
 
-  .quarto-about-trestles .about-entity {
-    float: left;
-    width: 32%;
-    margin: 0 2rem 1.5rem 0;
-  }
+.home-profile img {
+  width: 100%;
+  height: auto;
+}
 
-  .quarto-about-trestles .about-contents {
-    display: contents !important;
+.home-profile a {
+  font-size: 0.9rem;
+}
+
+@media (max-width: 640px) {
+  .home-profile {
+    float: none;
+    width: 100%;
+    margin: 0 auto 1.5rem auto;
   }
 }
