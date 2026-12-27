@@ -1,0 +1,15 @@
+@media (min-width: 900px) {
+  .quarto-about-trestles {
+    display: flow-root !important;
+  }
+
+  .quarto-about-trestles .about-entity {
+    float: left;
+    width: 32%;
+    margin: 0 2rem 1.5rem 0;
+  }
+
+  .quarto-about-trestles .about-contents {
+    display: contents !important;
+  }
+}
