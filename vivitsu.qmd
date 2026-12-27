@@ -4,9 +4,7 @@ page-layout: full
 toc: false
 ---
 
-## Research Funding and Industry Partnerships
-
-### Research Grants
+## Research Grants
 
 **Ongoing**
 
@@ -16,7 +14,7 @@ toc: false
 - **2025:** [Advanced Research Grant (ANRF)](https://anrfonline.in/ANRF/arg_anrf?HomePage=New) (3 years)  
   Joint with [Aditya Gopalan](https://ece.iisc.ac.in/~aditya/), IISc. [PI]
 
-- **2024:** [Indo-French Collaborative Research Grant (CEFIPRA)](https://www.cefipra.org/PgmAA.aspx?p=CS) (3 years)  
+- **2024:** [Indo-French Collaborative Research Grant (CEFIPRA)](https://www.cefipra.org/) (3 years)  
   Joint with [Alexandre Reiffers-Masson](https://alreiff.github.io/), IMT Atlantique, France. [PI]
 
 **Completed**
@@ -25,7 +23,7 @@ toc: false
 
 - **2020:** IISc Start-up Research Grant (2 years). [PI]
 
-### Industry Partnerships
+## Industry Partnerships
 
 - **2023:** [Walmart](https://corporate.walmart.com/about/international/walmart-india) – Corporate Social Responsibility (CSR) Research Grant (5 years). [Co-PI]
 
