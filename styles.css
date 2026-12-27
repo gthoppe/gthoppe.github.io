@@ -20,6 +20,7 @@ body:has(.academic-home) #title-block-header {
     grid-template-columns: 180px minmax(0, 1fr);
     gap: 2rem;
     align-items: center;
+    padding-bottom: 0;
 }
 
 /* Photograph */
@@ -61,7 +62,14 @@ body:has(.academic-home) #title-block-header {
     margin-top: 1.2rem;
     margin-bottom: 0.7rem;
     padding-bottom: 0.3rem;
-    border-bottom: 1px solid #d8dfe5;
+    border-bottom: none;
+}
+
+/* Reduce the gap before Recent News */
+
+#recent-news > h2,
+h2#recent-news {
+    margin-top: 0.5rem;
 }
 
 /* Compact paragraphs and lists */
