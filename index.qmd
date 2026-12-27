@@ -49,8 +49,8 @@ Before joining IISc, I held research positions at [Duke University](https://www.
 ## Recent News
 
 - **Dec 2026:** Our paper on [Discounted Exponential-Utility Reinforcement Learning](https://arxiv.org/abs/2608.01917) was selected for an oral presentation at AAAI 2027.
+- **Nov 2026:** S. R. Eshwar successfully defended his PhD thesis. Congratulations, Eshwar!
 - **Oct 2026:** Recognized as a **Top Area Chair at NeurIPS 2026**.
 - **Sep 2026:** Two papers accepted at NeurIPS 2026, on risk-sensitive reinforcement learning and robust distributed learning.
-- **Mar 2026:** Received the IISc Research Award.
 
 :::::
