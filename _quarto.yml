@@ -8,6 +8,7 @@ website:
   title: "Gugan Thoppe"
   site-url: https://gthoppe.github.io
   navbar:
+    title: false
     background: "#243c50"
     foreground: white
     left:
