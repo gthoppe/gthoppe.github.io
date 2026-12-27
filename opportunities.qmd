@@ -68,11 +68,7 @@ If shortlisted for an interview, you will be asked to explain your
 understanding of the problem, justify your approach and discuss
 your findings and their limitations.
 
-I value depth of understanding and original thinking more than
-successful experimental results. A well-reasoned partial solution
-is more valuable than a superficial implementation.
-
-### Emails That Will Be Ignored
+**Emails That Will Be Ignored**
 
 - Emails sent in bulk, containing AI-generated content that does not
   reflect your own thinking, or artificially connecting unrelated
@@ -87,9 +83,8 @@ is more valuable than a superficial implementation.
   or when I open them.
 
 Research at Vivitsu involves sustained intellectual effort and tackling difficult problems. If your primary objective is to obtain a certificate,
-a recommendation letter or a credential for your CV, our group is unlikely to be the right place for you.
+a recommendation letter or a credential for your CV, our group is unlikely to be the right place for you. Instead, I value depth of understanding and original thinking more than successful experimental results. A well-reasoned partial solution is more valuable than a superficial implementation.
 
 Applications may be sent in English, Hindi, Marathi or Tamil.
 
-Due to the large number of applications I receive, I may not be able
-to respond to every enquiry individually.
+Due to the large number of applications I receive, I may not be able to respond to every enquiry individually.
