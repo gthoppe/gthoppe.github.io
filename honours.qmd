@@ -1,0 +1,26 @@
+---
+title: "Honours & Awards"
+page-layout: full
+toc: false
+---
+
+## Awards and Fellowships
+
+- **2026:** IISc Research Award.
+- **2022:** [IISc Excellence in Teaching Award](https://iisc.ac.in/events/new-excellence-in-teaching-award-to-recognise-outstanding-teachers-at-iisc/).
+- **2022:** [Pratiksha Trust Young Investigator Award](https://iisc.ac.in/young-investigators/#ffs-tabbed-14).
+- **2022:** [SERB International Research Experience (SIRE) Fellowship](https://www.serbonline.in/SERB/Sire).
+- **2017:** [TIFR Alumni Association – Sasken Best PhD Thesis Award](https://www.tifr.res.in/~endowment/thesis-awards.htm).
+- **2013–2014:** IBM PhD Fellowship.
+
+## Professional Honours
+
+- **2024:** Elevated to IEEE Senior Member.
+- **2024:** Selected for the [ACM India Eminent Speaker Program (ESP) Panel](https://india.acm.org/education/learning/eminent-speaker-program).
+- **2019:** [Distinguished Alumnus, Shah & Anchor Kutchhi Engineering College](https://www.shahandanchor.com/home/our-distinguished-alumni/).
+
+## Service Recognitions
+
+- **2026:** Top Area Chair, NeurIPS.
+- **2022:** [Outstanding Reviewer (Top 10%), ICML](https://icml.cc/Conferences/2022/Reviewers/).
+- **2020:** Outstanding Service as Reviewer, IEEE Control Systems Letters.
