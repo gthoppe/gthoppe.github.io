@@ -31,15 +31,8 @@ toc: false
 [Google Scholar](https://scholar.google.co.in/citations?user=X5zV3s8AAAAJ)
 
 :::
-
+  
 ::::
-
-## Recent News
-
-- **Dec 2026:** Our paper on [Discounted Exponential-Utility Reinforcement Learning](https://arxiv.org/abs/2608.01917) was selected for an oral presentation at AAAI 2027.
-- **Oct 2026:** Recognized as a **Top Area Chair at NeurIPS 2026**.
-- **Sep 2026:** Two papers accepted at NeurIPS 2026, on risk-sensitive reinforcement learning and robust distributed learning.
-- **Mar 2026:** Received the IISc Research Award.
 
 ## About Me
 
@@ -53,5 +46,12 @@ I am an applied probabilist interested in the mathematical foundations and appli
 I lead **Vivitsu**, a research group engaged in both theoretical and experimental research.
 
 Before joining IISc, I held research positions at Duke University and Technion – Israel Institute of Technology. I obtained my PhD and MS from TIFR, Mumbai, under the supervision of Prof. Vivek S. Borkar.
+
+## Recent News
+
+- **Dec 2026:** Our paper on [Discounted Exponential-Utility Reinforcement Learning](https://arxiv.org/abs/2608.01917) was selected for an oral presentation at AAAI 2027.
+- **Oct 2026:** Recognized as a **Top Area Chair at NeurIPS 2026**.
+- **Sep 2026:** Two papers accepted at NeurIPS 2026, on risk-sensitive reinforcement learning and robust distributed learning.
+- **Mar 2026:** Received the IISc Research Award.
 
 :::::
