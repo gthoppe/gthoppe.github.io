@@ -36,13 +36,15 @@ toc: false
 
 ## About Me
 
-I am broadly interested in **reinforcement learning**, **stochastic optimization** and **AI for healthcare**. I am particularly attracted to algorithms that arise naturally from mathematical principles and are useful in practice. In our research group, [Vivitsu](vivitsu.qmd), we explore the following topics within each of these areas:
+My research spans three broad areas:
 
 - **Reinforcement learning:** Foundations of approximate policy iteration, risk-sensitive RL, deep RL and agentic AI.
 - **Stochastic optimization:** Acceleration, distributed learning and learning with adversaries.
 - **AI for healthcare:** AI-assisted cancer diagnosis and EEG-based brain monitoring.
 
-I also have research interests in random topology, topological data analysis, blockchains and finance.
+Across these areas, I am particularly attracted to practically useful algorithms that arise naturally from mathematical principles.
+
+My other research interests include random topology, topological data analysis, blockchains and finance.
 
 Before joining IISc, I held research positions at [Duke University](https://www.duke.edu/) and [Technion – Israel Institute of Technology](https://www.technion.ac.il/en/). Prior to that, I obtained my PhD and MS from the [Tata Institute of Fundamental Research (TIFR)](https://www.tifr.res.in/), Mumbai, under the supervision of [Prof. Vivek S. Borkar](https://www.ee.iitb.ac.in/people/faculty/vivek-shripad-borkar/).
 
