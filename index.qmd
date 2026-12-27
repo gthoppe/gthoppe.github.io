@@ -1,0 +1,35 @@
+---
+title: "Gugan Thoppe"
+---
+
+**Associate Professor**
+
+Department of Computer Science and Automation  
+Indian Institute of Science, Bengaluru, India
+
+## About me
+
+I am an Associate Professor in the Department of 
+Computer Science and Automation at the Indian 
+Institute of Science (IISc), Bengaluru.
+
+My research focuses on the mathematical foundations 
+and applications of reinforcement learning, with an 
+emphasis on developing reliable, scalable, and 
+computationally efficient learning algorithms.
+
+I lead Vivitsu, a research group working on 
+theoretical and experimental aspects of machine learning.
+
+## Research interests
+
+- Reinforcement Learning
+- Stochastic Approximation
+- Risk-Sensitive Learning
+- Distributed and Robust Learning
+- Applied Topology
+- AI for Healthcare
+
+## Contact
+
+Email: gthoppe@iisc.ac.in
