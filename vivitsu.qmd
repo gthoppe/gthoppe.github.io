@@ -16,7 +16,7 @@ toc: false
 - **2025:** [Advanced Research Grant (ANRF)](https://anrfonline.in/ANRF/arg_anrf?HomePage=New) (3 years)  
   Joint with [Aditya Gopalan](https://ece.iisc.ac.in/~aditya/), IISc. [PI]
 
-- **2024:** [Indo-French Collaborative Research Grant (CEFIPRA)](https://www.cefipra.org/csrp-project/) (3 years)  
+- **2024:** [Indo-French Collaborative Research Grant (CEFIPRA)](https://www.cefipra.org/PgmAA.aspx?p=CS) (3 years)  
   Joint with [Alexandre Reiffers-Masson](https://alreiff.github.io/), IMT Atlantique, France. [PI]
 
 **Completed**
