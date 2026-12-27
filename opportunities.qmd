@@ -72,7 +72,7 @@ I value depth of understanding and original thinking more than
 successful experimental results. A well-reasoned partial solution
 is more valuable than a superficial implementation.
 
-#### Emails That Will Be Ignored
+### Emails That Will Be Ignored
 
 - Emails sent in bulk, containing AI-generated content that does not
   reflect your own thinking, or artificially connecting unrelated
