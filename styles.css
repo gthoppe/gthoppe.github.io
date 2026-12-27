@@ -39,7 +39,7 @@ body:has(.academic-home) {
     & h2 {
         font-size: 1.35rem;
         color: #243c50;
-        margin: 1.2rem 0 0.7rem;
+        margin: 1.5rem 0 0.7rem;
         padding: 0;
         border: none;
     }
@@ -107,13 +107,6 @@ body:has(.academic-home) {
             & p:last-child {
                 margin-bottom: 0;
             }
-        }
-
-        /* Spacing before the first section */
-
-        & + section > h2,
-        & + h2 {
-            margin-top: 0.5rem;
         }
 
         /* Mobile layout */
