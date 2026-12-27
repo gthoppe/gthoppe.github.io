@@ -4,6 +4,10 @@ page-layout: full
 toc: false
 ---
 
+Our research group is named **Vivitsu (विवित्सु / ವಿವಿತ್ಸು)**, a Samskritam word meaning **"one who wishes to know."** As explained by [Nityananda Misra](https://twitter.com/misranityanand/status/1299543514858971137), its meaning can be derived as follows: √vid (to know), √vivid (to wish or desire to know), and vivitsu (one who wishes or desires to know).
+
+---
+
 ## Research Grants
 
 **Ongoing**
@@ -14,7 +18,7 @@ toc: false
 - **2025:** [Advanced Research Grant (ANRF)](https://anrfonline.in/ANRF/arg_anrf?HomePage=New) (3 years)  
   Joint with [Aditya Gopalan](https://ece.iisc.ac.in/~aditya/), IISc. [PI]
 
-- **2024:** [Indo-French Collaborative Research Grant (CEFIPRA)](https://www.cefipra.org/) (3 years)  
+- **2024:** [Indo-French Collaborative Research Grant (CEFIPRA)](https://www.cefipra.org/csrp-project/) (3 years)  
   Joint with [Alexandre Reiffers-Masson](https://alreiff.github.io/), IMT Atlantique, France. [PI]
 
 **Completed**
@@ -22,6 +26,8 @@ toc: false
 - **2022:** [Core Research Grant (DST-SERB)](http://serb.gov.in/emr.php) (3 years). [PI]
 
 - **2020:** IISc Start-up Research Grant (2 years). [PI]
+
+---
 
 ## Industry Partnerships
 
