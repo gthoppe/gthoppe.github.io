@@ -68,7 +68,7 @@ If shortlisted for an interview, you will be asked to explain your
 understanding of the problem, justify your approach and discuss
 your findings and their limitations.
 
-**Emails That Will Be Ignored**
+**Emails That Will Be Ignored:**
 
 - Emails sent in bulk, containing AI-generated content that does not
   reflect your own thinking, or artificially connecting unrelated
