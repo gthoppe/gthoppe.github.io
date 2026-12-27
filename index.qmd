@@ -40,7 +40,7 @@ I am broadly interested in **reinforcement learning**, **stochastic optimization
 
 - **Reinforcement learning:** Foundations of approximate policy iteration, risk-sensitive RL, deep RL and agentic AI.
 - **Stochastic optimization:** Acceleration, distributed learning and learning with adversaries.
-- **AI for healthcare:** Computational pathology, adaptive sensing and efficient inference.
+- **AI for healthcare:** AI-assisted cancer diagnosis and EEG-based brain monitoring.
 
 I also have research interests in random topology, topological data analysis, blockchains and finance.
 
