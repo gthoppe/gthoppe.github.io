@@ -36,7 +36,7 @@ toc: false
 
 ## About Me
 
-I am broadly interested in **reinforcement learning** and **optimization** and am particularly attracted to practically useful algorithms that arise naturally from mathematical principles. In our research group, **[Vivitsu](vivitsu.qmd)**, we study and develop such algorithms in the following areas:
+I am broadly interested in **reinforcement learning**, **stochastic optimization** and **AI for healthcare**. I am particularly attracted to algorithms that arise naturally from mathematical principles and are useful in practice. In our research group, [Vivitsu](vivitsu.qmd), we explore the following topics within each of these areas:
 
 - **Reinforcement learning:** Foundations of approximate policy iteration, risk-sensitive RL, deep RL and agentic AI.
 - **Stochastic optimization:** Acceleration, distributed learning and learning with adversaries.
