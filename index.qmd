@@ -28,7 +28,7 @@ toc: false
 
 **Email:** gthoppe [at] iisc.ac.in
 
-[Google Scholar](https://scholar.google.co.in/citations?user=X5zV3s8AAAAJ) · [Honours & Awards](honours.qmd)
+[Google Scholar](https://scholar.google.co.in/citations?user=X5zV3s8AAAAJ) · [Honours](honours.qmd)
 
 :::
 
