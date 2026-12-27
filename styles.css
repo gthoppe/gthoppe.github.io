@@ -107,6 +107,17 @@ h2#recent-news {
         text-align: center;
     }
 
+/* Reduce space between navbar and profile */
+
+body:has(.academic-home) main.content {
+    margin-top: 0.25rem;
+    padding-top: 0;
+}
+
+.academic-home {
+    padding-top: 0;
+}
+
     .academic-photo img {
         max-width: 160px;
         margin: 0 auto;
