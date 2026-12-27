@@ -44,7 +44,7 @@ I am broadly interested in **reinforcement learning** and **optimization** and a
 
 I also have research interests in random topology, topological data analysis, blockchains and finance.
 
-Before joining IISc, I held research positions at Duke University and Technion – Israel Institute of Technology. I obtained my PhD and MS from the Tata Institute of Fundamental Research (TIFR), Mumbai, under the supervision of [Prof. Vivek S. Borkar](https://www.ee.iitb.ac.in/people/faculty/vivek-shripad-borkar/).
+Before joining IISc, I held research positions at [Duke University](https://www.duke.edu/) and [Technion – Israel Institute of Technology](https://www.technion.ac.il/en/). I obtained my PhD and MS from the Tata Institute of Fundamental Research (TIFR), Mumbai, under the supervision of [Prof. Vivek S. Borkar](https://www.ee.iitb.ac.in/people/faculty/vivek-shripad-borkar/).
 
 ## Recent News
 
