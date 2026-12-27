@@ -17,7 +17,7 @@ website:
       - href: research.qmd
         text: Research
       - href: honours.qmd
-        text: honours
+        text: Honours
       - href: teaching.qmd
         text: Teaching
       - href: notes.qmd
