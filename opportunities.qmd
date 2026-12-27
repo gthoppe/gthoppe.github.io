@@ -11,8 +11,7 @@ interested in joining our research group, [Vivitsu](vivitsu.qmd), in the followi
 - **Postdoctoral Researchers**
 - **PhD Students**
 - **MTech (Research) Students**
-- **Pre-doctoral Researchers and Project Associates**
-- **Research Interns**
+- **Research Interns (Pre-doctoral Researchers/Project Associates)**
 
 Through our research grants and industry collaborations, we offer
 competitive salaries and fellowship top-ups to eligible candidates,
@@ -20,8 +19,7 @@ subject to IISc norms.
 
 ## Research Expectations
 
-We aim to advance both the theory and applications of reinforcement
-learning and optimization, questioning established ideas and, when
+We aim to advance both the theory and applications of reinforcement learning and optimization, questioning established ideas and, when
 necessary, rethinking existing approaches from the ground up.
 
 In keeping with the spirit of our group's name, Vivitsu, we seek candidates "who wish to know". In particular, we seek researchers who:
@@ -30,6 +28,9 @@ In keeping with the spirit of our group's name, Vivitsu, we seek candidates "who
 - **Think independently and take initiative** by forming their own views and taking ownership of problems rather than waiting for instructions.
 - Bring **rigour and clarity** to their work by developing sound mathematical arguments, designing meaningful experiments and communicating ideas precisely.
 - Show **intellectual courage and perseverance** by reasoning from first principles, challenging established ideas when logic demands it and persisting through setbacks.
+
+Our research involves sustained intellectual effort and tackling difficult problems. If your only objective is to obtain a certificate,
+a recommendation letter or a credential for your CV, our group is unlikely to be the right place for you. 
 
 ## How to Apply
 
@@ -48,10 +49,9 @@ Please email me directly if you are interested in working with our group.
 ### Before Applying
 
 Before emailing me, please familiarize yourself with our research
-interests and [recent publications](research.qmd).
+interests and [recent publications](https://scholar.google.com/citations?user=X5zV3s8AAAAJ&hl=en).
 
-**Preference will be given to candidates who have worked on one of our
-[Exploratory Projects](projects.qmd).** Candidates who have undertaken
+**Preference will be given to candidates who have worked on one of our [Exploratory Projects](projects.qmd).** Candidates who have undertaken
 comparable independent research are also welcome to share their work.
 
 Your application email should include:
@@ -59,32 +59,23 @@ Your application email should include:
 - Your CV.
 - Your research interests and reasons for joining Vivitsu.
 - Relevant coursework and previous projects.
-- A brief discussion of your exploratory project or independent research,
-  including your approach, findings and insights.
+- A brief discussion of your exploratory project or your best independent research, including your approach, findings and insights.
 - Links to relevant reports, papers or code, where applicable.
 - Your proposed duration and earliest starting date, where applicable.
+- Postdoctoral candidates also need to submit a short research proposal highlighting your ambition and depth of knowledge.
 
-If shortlisted for an interview, you will be asked to explain your
-understanding of the problem, justify your approach and discuss
-your findings and their limitations.
+If shortlisted for an interview, you will be asked to discuss your work on our exploratory projects or your independent research, explain your understanding of the problem, justify your approach, and discuss your findings and their limitations. I value depth of understanding, original thinking and rigorous experimentation over an extensive list of poorly understood results. Even a partial solution is valuable if it is well reasoned.
 
-**Emails That Will Be Ignored:**
+Applications may be sent in English, Hindi, Marathi or Tamil.
+
+Due to the large number of applications I receive, I may not be able to respond to every enquiry individually.
+
+The following kind of **emails will be ignored:**
 
 - Emails sent in bulk, containing AI-generated content that does not
   reflect your own thinking, or artificially connecting unrelated
   work to our research.
 
-- Emails sent by others on your behalf seeking a position for you.
-  I view such requests negatively, as I expect candidates to take
-  initiative and apply on their own merits. I will request
-  recommendation letters if needed.
+- Emails sent by others on your behalf seeking a position for you. I view such requests very negatively. If you cannot apply on your own skills, you are simply not good enough. I will request recommendation letters if needed.
 
-- Emails containing tracking mechanisms that monitor whether
-  or when I open them.
-
-Research at Vivitsu involves sustained intellectual effort and tackling difficult problems. If your primary objective is to obtain a certificate,
-a recommendation letter or a credential for your CV, our group is unlikely to be the right place for you. Instead, I value depth of understanding and original thinking more than successful experimental results. A well-reasoned partial solution is more valuable than a superficial implementation.
-
-Applications may be sent in English, Hindi, Marathi or Tamil.
-
-Due to the large number of applications I receive, I may not be able to respond to every enquiry individually.
+- Emails containing tracking mechanisms that monitor whether or when I open them.
