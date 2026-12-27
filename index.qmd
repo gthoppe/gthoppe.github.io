@@ -1,35 +1,64 @@
 ---
 title: "Gugan Thoppe"
+subtitle: "குகன் தொப்பே · गुगन थोप्पे"
+image: GT_Photo.jpg
+
+about:
+  template: trestles
+  image-shape: rectangle
+  image-width: 14em
+  image-alt: "Gugan Thoppe"
+  links:
+    - icon: mortarboard
+      text: Google Scholar
+      href: https://scholar.google.co.in/citations?user=X5zV3s8AAAAJ
+    - icon: github
+      text: GitHub
+      href: https://github.com/gthoppe
+    - icon: building
+      text: IISc
+      href: https://www.csa.iisc.ac.in/people/gugan-thoppe/
 ---
 
-**Associate Professor**
-
-Department of Computer Science and Automation  
-Indian Institute of Science, Bengaluru, India
-
-## About me
-
-I am an Associate Professor in the Department of 
-Computer Science and Automation at the Indian 
+I am an Associate Professor in the Department of
+Computer Science and Automation at the Indian
 Institute of Science (IISc), Bengaluru.
 
-My research focuses on the mathematical foundations 
-and applications of reinforcement learning, with an 
-emphasis on developing reliable, scalable, and 
-computationally efficient learning algorithms.
+I am an applied probabilist interested in the mathematical
+foundations and applications of learning algorithms.
+My research interests include:
 
-I lead Vivitsu, a research group working on 
-theoretical and experimental aspects of machine learning.
+- **Reinforcement learning:** Reliable and scalable
+  algorithms, policy improvement and risk-sensitive
+  decision-making.
+- **Stochastic approximation and optimization:** Design
+  and theoretical analysis of learning algorithms.
+- **Applied topology:** Random topological structures
+  and topological data analysis.
+- **AI for healthcare:** Applications of reinforcement
+  learning to computational pathology.
 
-## Research interests
+I lead **Vivitsu**, a research group engaged in
+both theoretical and experimental research.
 
-- Reinforcement Learning
-- Stochastic Approximation
-- Risk-Sensitive Learning
-- Distributed and Robust Learning
-- Applied Topology
-- AI for Healthcare
+Before joining IISc, I held research positions at
+Duke University and Technion – Israel Institute
+of Technology. I obtained my PhD and MS from the
+Tata Institute of Fundamental Research (TIFR),
+Mumbai, under the supervision of Prof. Vivek S.
+Borkar.
 
-## Contact
+**Email:** gthoppe [at] iisc.ac.in
 
-Email: gthoppe@iisc.ac.in
+## Recent news
+
+- **Dec 2026:** Our paper,
+  [Finite-Time Analysis of Discounted
+  Exponential-Utility Reinforcement Learning](https://arxiv.org/abs/2608.01917),
+  was selected for an oral presentation at AAAI 2027.
+
+- **Sep 2026:** Two papers accepted at NeurIPS 2026,
+  on risk-sensitive reinforcement learning and
+  robust distributed learning.
+
+- **2026:** Received the IISc Research Award.
