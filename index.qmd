@@ -20,9 +20,7 @@ about:
       href: https://www.csa.iisc.ac.in/people/gugan-thoppe/
 ---
 
-I am an Associate Professor in the Department of
-Computer Science and Automation at the Indian
-Institute of Science (IISc), Bengaluru.
+I am an Associate Professor in the Department of Computer Science and Automation at the Indian Institute of Science (IISc), Bengaluru. 
 
 I am an applied probabilist interested in the mathematical
 foundations and applications of learning algorithms.
