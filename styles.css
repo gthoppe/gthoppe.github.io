@@ -1,24 +1,36 @@
-/* Quarto page settings */
+/* Website content */
 
-body:has(.academic-home) {
+#quarto-document-content {
 
-    & #quarto-document-content {
-        margin-top: 0.75rem;
-        padding-top: 0;
-    }
+    /* Colours */
 
-    & #title-block-header {
-        display: none;
-    }
-}
+    --heading-color: #243c50;
+    --link-color: #175d91;
 
-/* Homepage */
-
-.academic-home {
-    max-width: 1050px;
-    margin: 0 auto;
-    padding-bottom: 0.5rem;
     line-height: 1.5;
+
+    /* Heading hierarchy */
+
+    & h1 {
+        font-size: 2rem;
+        color: var(--heading-color);
+    }
+
+    & h2 {
+        font-size: 1.35rem;
+        font-weight: 600;
+        color: var(--heading-color);
+        margin: 1.5rem 0 0.7rem;
+        padding: 0;
+        border: none;
+    }
+
+    & h3 {
+        font-size: 1.1rem;
+        font-weight: 600;
+        color: var(--heading-color);
+        margin: 1rem 0 0.5rem;
+    }
 
     /* Paragraphs and lists */
 
@@ -34,87 +46,95 @@ body:has(.academic-home) {
         margin-bottom: 0.2rem;
     }
 
-    /* Section headings */
-
-    & h2 {
-        font-size: 1.35rem;
-        color: #243c50;
-        margin: 1.5rem 0 0.7rem;
-        padding: 0;
-        border: none;
-    }
-
     /* Links */
 
     & a {
-        color: #175d91;
+        color: var(--link-color);
         text-decoration: none;
 
-        &:hover {
+        &:hover,
+        &:focus-visible {
             text-decoration: underline;
         }
     }
 
-    /* Profile */
+    /* Homepage-specific page settings */
 
-    & .academic-profile {
-        display: grid;
-        grid-template-columns: 180px minmax(0, 1fr);
-        gap: 2rem;
-        align-items: center;
+    &:has(.academic-home) {
+        margin-top: 0.75rem;
+        padding-top: 0;
 
-        /* Photograph */
-
-        & .academic-photo {
-
-            & img {
-                display: block;
-                width: 100%;
-                height: auto;
-                border-radius: 5px;
-
-                @media (max-width: 640px) {
-                    max-width: 160px;
-                    margin: 0 auto;
-                }
-            }
-
-            & p {
-                margin: 0;
-            }
+        & #title-block-header {
+            display: none;
         }
+    }
 
-        /* Profile details */
+    /* Homepage */
 
-        & .academic-details {
+    & .academic-home {
+        max-width: 1050px;
+        margin: 0 auto;
+        padding-bottom: 0.5rem;
 
-            & h1 {
-                font-size: 2rem;
-                color: #243c50;
-                margin: 0 0 0.3rem;
-            }
+        /* Profile */
 
-            & .native-name {
-                font-size: 1.15rem;
-                color: #555;
-                margin-bottom: 0.6rem;
+        & .academic-profile {
+            display: grid;
+            grid-template-columns: 180px minmax(0, 1fr);
+            gap: 2rem;
+            align-items: center;
+
+            /* Photograph */
+
+            & .academic-photo {
+
+                & img {
+                    display: block;
+                    width: 100%;
+                    height: auto;
+                    border-radius: 5px;
+
+                    @media (max-width: 640px) {
+                        max-width: 160px;
+                        margin: 0 auto;
+                    }
+                }
 
                 & p {
                     margin: 0;
                 }
             }
 
-            & p:last-child {
-                margin-bottom: 0;
+            /* Profile details */
+
+            & .academic-details {
+
+                & h1 {
+                    margin: 0 0 0.3rem;
+                }
+
+                & .native-name {
+                    font-size: 1.15rem;
+                    color: #555;
+                    margin-bottom: 0.6rem;
+
+                    & p {
+                        margin: 0;
+                    }
+                }
+
+                & p:last-child {
+                    margin-bottom: 0;
+                }
             }
-        }
 
-        /* Mobile layout */
+            /* Mobile layout */
 
-        @media (max-width: 640px) {
-            grid-template-columns: 1fr;
-            gap: 1rem;
-            text-align: center;
+            @media (max-width: 640px) {
+                grid-template-columns: 1fr;
+                gap: 1rem;
+                text-align: center;
+            }
         }
     }
 }
