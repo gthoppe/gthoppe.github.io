@@ -1,3 +1,28 @@
 ---
 title: "Research"
+toc: false
 ---
+
+For a complete list of publications, see my [Google Scholar profile](https://scholar.google.co.in/citations?user=X5zV3s8AAAAJ).
+
+## Recent Publications
+
+- [Finite-Time Analysis of Discounted Exponential-Utility Reinforcement Learning](https://arxiv.org/abs/2608.01917)  
+  Ankur Naskar, Vivek T. A., Aditya Kumar, Gugan Thoppe, Prashanth L. A.  
+  **AAAI 2027 (Oral Presentation)**
+
+- [End-to-End and Phase-Level Performance Optimization for Hyperledger Fabric](https://arxiv.org/abs/2604.27174)  
+  Pavan Sollu, Aniruddha Mukherjee, Divya Pulivarthi, S. R. Eshwar, Gugan Thoppe, Kshitij Pratihast, Tittu Varghese, Hrishikesh Nashikkar, Yogesh Simmhan.  
+  **Concurrency and Computation: Practice and Experience (Accepted)**
+
+- [Reinforcement Learning for Exponential Utility: Algorithms and Convergence in Discounted MDPs](https://arxiv.org/abs/2605.08053)  
+  Gugan Thoppe, Prashanth L. A., Ankur Naskar, Sanjay P. Bhat.  
+  **NeurIPS 2026**
+
+- [Adversary-Robust Learning from Fully Asynchronous Directional Derivative Estimates](https://arxiv.org/abs/2605.09337)  
+  Anik Kumar Paul, Nibedita Roy, Nagesh Talagani, Swetha Ganesh, Gugan Thoppe, Alexandre Reiffers-Masson.  
+  **NeurIPS 2026**
+
+- [What Can Be Recovered Under Sparse Adversarial Corruption? Assumption-Free Theory for Linear Measurements](https://arxiv.org/abs/2510.24215)  
+  Vishal Halder, Alexandre Reiffers-Masson, Abdeldjalil Aïssa-El-Bey, Gugan Thoppe.  
+  **EUSIPCO 2026**
