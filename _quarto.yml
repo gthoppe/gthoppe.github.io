@@ -1,0 +1,15 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "Gugan Thoppe"
+  navbar:
+    left:
+      - href: index.qmd
+        text: About Me
+
+format:
+  html:
+    theme: cosmo
+    toc: false
