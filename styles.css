@@ -1,24 +1,108 @@
-.home-profile {
-  float: left;
-  width: 28%;
-  max-width: 220px;
-  margin: 0 2rem 1rem 0;
-  text-align: center;
+/* Homepage layout */
+
+.academic-home {
+    max-width: 1050px;
+    margin: 0 auto;
+    padding: 0.5rem 0 1rem;
+    line-height: 1.5;
 }
 
-.home-profile img {
-  width: 100%;
-  height: auto;
+/* Hide the redundant default page title */
+
+body:has(.academic-home) #title-block-header {
+    display: none;
 }
 
-.home-profile a {
-  font-size: 0.9rem;
+/* Profile section */
+
+.academic-profile {
+    display: grid;
+    grid-template-columns: 180px minmax(0, 1fr);
+    gap: 2rem;
+    align-items: center;
+    padding-bottom: 1.25rem;
+    border-bottom: 1px solid #d8dfe5;
 }
+
+/* Photograph */
+
+.academic-photo img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 5px;
+}
+
+.academic-photo p {
+    margin: 0;
+}
+
+/* Profile details */
+
+.academic-details h1 {
+    font-size: 2rem;
+    color: #243c50;
+    margin: 0 0 0.3rem;
+}
+
+.native-name {
+    font-size: 1.15rem;
+    color: #555;
+    margin-bottom: 0.6rem;
+}
+
+.academic-details p {
+    margin-bottom: 0.6rem;
+}
+
+/* Section headings */
+
+.academic-home h2 {
+    font-size: 1.35rem;
+    color: #243c50;
+    margin-top: 1.2rem;
+    margin-bottom: 0.7rem;
+    padding-bottom: 0.3rem;
+    border-bottom: 1px solid #d8dfe5;
+}
+
+/* Compact paragraphs and lists */
+
+.academic-home p {
+    margin-bottom: 0.7rem;
+}
+
+.academic-home ul {
+    padding-left: 1.3rem;
+    margin-bottom: 0.7rem;
+}
+
+.academic-home li {
+    margin-bottom: 0.2rem;
+}
+
+/* Links */
+
+.academic-home a {
+    text-decoration: none;
+    color: #175d91;
+}
+
+.academic-home a:hover {
+    text-decoration: underline;
+}
+
+/* Mobile-friendly layout */
 
 @media (max-width: 640px) {
-  .home-profile {
-    float: none;
-    width: 100%;
-    margin: 0 auto 1.5rem auto;
-  }
+    .academic-profile {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+        text-align: center;
+    }
+
+    .academic-photo img {
+        max-width: 160px;
+        margin: 0 auto;
+    }
 }
