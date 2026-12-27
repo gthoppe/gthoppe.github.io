@@ -110,7 +110,7 @@ h2#recent-news {
 /* Reduce space between navbar and profile */
 
 body:has(.academic-home) main.content {
-    margin-top: 0.25rem;
+    margin-top: 0.10rem;
     padding-top: 0;
 }
 
