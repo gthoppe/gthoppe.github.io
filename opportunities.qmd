@@ -1,3 +1,56 @@
 ---
 title: "Opportunities"
+toc: false
 ---
+
+## Positions and Funding
+
+I welcome applications from motivated students and researchers interested in joining [Vivitsu](vivitsu.qmd) in the following capacities:
+
+- **Postdoctoral Researchers**
+- **PhD Students**
+- **MTech (Research) Students**
+- **Pre-doctoral Researchers and Project Associates**
+- **Research Interns**
+
+Through our research grants and industry collaborations, we offer competitive salaries and fellowship top-ups to eligible candidates, subject to IISc norms.
+
+## Research Expectations
+
+Our research involves both mathematical and experimental work. We are particularly interested in understanding why algorithms work, developing new algorithms guided by mathematical principles, and evaluating them in practice.
+
+I value the following qualities in prospective researchers:
+
+- Intellectual curiosity and independent thinking.
+- Strong mathematical or computational skills.
+- Willingness to learn beyond one's current expertise.
+- Ability to communicate ideas clearly.
+- Persistence in solving challenging problems.
+
+I do not expect candidates to possess all these qualities at the outset, but I expect a willingness to develop them.
+
+## How to Apply
+
+### PhD and MTech (Research)
+
+Admission to these programmes is through the formal IISc admission process. Please refer to the [CSA admissions page](https://www.csa.iisc.ac.in/~deepakd/csa-web/prospective-students.html) for details.
+
+### Postdoctoral Researchers
+
+Please refer to the [IISc Postdoctoral Fellowship](https://iisc.ac.in/careers/post-doctoral-fellowship/) page. Interested candidates may also contact me regarding project-funded positions.
+
+### Project Associates, Pre-doctoral Researchers and Research Interns
+
+Before contacting me, please familiarize yourself with our research interests and recent publications.
+
+Your application should include:
+
+- Your CV.
+- Your research interests and why they align with ours.
+- Details of relevant coursework and previous projects.
+- Links to research articles, technical reports or code, if available.
+- Your proposed duration and earliest starting date.
+
+ For your email to catch my attention, please keep the following things in mind. 
+
+Applications may be sent in English, Hindi, Marathi or Tamil. While I try to reply to each and every one, it is becoming increasingly difficult to continue doing so due to the large number of applications. If you don't hear from me within a week, please send me a reminder. If you don't hear from me even then, it is likely that your application did not excite me.
