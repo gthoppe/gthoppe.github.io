@@ -21,9 +21,8 @@ subject to IISc norms.
 ## Research Expectations
 
 Our research involves both mathematical and experimental work.
-We are particularly interested in understanding why algorithms work,
-developing new algorithms guided by mathematical principles,
-and evaluating them in practice.
+We are particularly interested in understanding why algorithms work from first principles,
+developing new algorithms guided by these insights, and evaluating them in practice.
 
 I value the following qualities in prospective researchers:
 
