@@ -1,35 +1,56 @@
 ---
 title: "Gugan Thoppe"
-subtitle: "குகன் தொப்பே · गुगन थोप्पे"
+page-layout: full
+toc: false
 ---
 
-::: {.home-profile}
+::::: {.academic-home}
+
+:::: {.academic-profile}
+
+::: {.academic-photo}
 
 ![](profile.jpg){fig-alt="Gugan Thoppe"}
 
-[Google Scholar](https://scholar.google.co.in/citations?user=X5zV3s8AAAAJ) ·
-[GitHub](https://github.com/gthoppe) ·
-[IISc](https://www.csa.iisc.ac.in/people/gugan-thoppe/)
+:::
+
+::: {.academic-details}
+
+<h1>Gugan Thoppe</h1>
+
+::: {.native-name}
+குகன் தொப்பே · गुगन थोप्पे
+:::
+
+**Associate Professor**  
+Department of Computer Science and Automation  
+Indian Institute of Science (IISc), Bengaluru
+
+**Email:** gthoppe [at] iisc.ac.in
+
+[Google Scholar](https://scholar.google.co.in/citations?user=X5zV3s8AAAAJ) · [GitHub](https://github.com/gthoppe) · [IISc](https://www.csa.iisc.ac.in/people/gugan-thoppe/)
 
 :::
 
-I am an Associate Professor in the Department of Computer Science and Automation at the Indian Institute of Science (IISc), Bengaluru.
+::::
+
+## Recent News
+
+- **Dec 2026:** Our paper on [Discounted Exponential-Utility Reinforcement Learning](https://arxiv.org/abs/2608.01917) was selected for an oral presentation at AAAI 2027.
+- **Sep 2026:** Two papers accepted at NeurIPS 2026, on risk-sensitive reinforcement learning and robust distributed learning.
+- **2026:** Received the IISc Research Award.
+
+## About Me
 
 I am an applied probabilist interested in the mathematical foundations and applications of learning algorithms. My research interests include:
 
 - **Reinforcement learning:** Reliable and scalable algorithms, policy improvement and risk-sensitive decision-making.
-- **Stochastic approximation and optimization:** Design and theoretical analysis of learning algorithms.
+- **Stochastic approximation and optimization:** Design and analysis of learning algorithms.
 - **Applied topology:** Random topological structures and topological data analysis.
-- **AI for healthcare:** Applications of reinforcement learning to computational pathology.
+- **AI for healthcare:** Reinforcement learning for computational pathology.
 
 I lead **Vivitsu**, a research group engaged in both theoretical and experimental research.
 
-Before joining IISc, I held research positions at Duke University and Technion – Israel Institute of Technology. I obtained my PhD and MS from the Tata Institute of Fundamental Research (TIFR), Mumbai, under the supervision of Prof. Vivek S. Borkar.
+Before joining IISc, I held research positions at Duke University and Technion – Israel Institute of Technology. I obtained my PhD and MS from TIFR, Mumbai, under the supervision of Prof. Vivek S. Borkar.
 
-**Email:** gthoppe [at] iisc.ac.in
-
-## Recent news
-
-- **Dec 2026:** Our paper, [Finite-Time Analysis of Discounted Exponential-Utility Reinforcement Learning](https://arxiv.org/abs/2608.01917), was selected for an oral presentation at AAAI 2027.
-- **Sep 2026:** Two papers accepted at NeurIPS 2026, on risk-sensitive reinforcement learning and robust distributed learning.
-- **2026:** Received the IISc Research Award.
+:::::
