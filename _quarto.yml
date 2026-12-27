@@ -24,6 +24,8 @@ website:
         text: Research group
       - href: opportunities.qmd
         text: Opportunities
+      - href: projects.qmd
+        text: Exploratory projects
 
 format:
   html:
