@@ -1,9 +1,12 @@
 ---
 title: "Research"
 toc: false
+page-layout: full
 ---
 
 For a complete list of publications, see my [Google Scholar profile](https://scholar.google.co.in/citations?user=X5zV3s8AAAAJ).
+
+---
 
 ## Recent Publications
 
